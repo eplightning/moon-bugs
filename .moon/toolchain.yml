@@ -1,0 +1,11 @@
+$schema: 'https://moonrepo.dev/schemas/toolchain.json'
+
+unstable_javascript:
+  dedupeOnLockfileChange: false
+  packageManager: bun
+
+# unstable_node: {}
+
+unstable_bun:
+  installArgs: ['--frozen-lockfile']
+
